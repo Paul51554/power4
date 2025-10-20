@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Puissance 4</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>Puissance 4</h1>
+
+  <div id="game-board">
+    {{range $i, $row := .Board}}
+      {{range $j, $cell := $row}}
+        <form method="POST" action="/play">
+          <input type="hidden" name="col" value="{{$j}}">
+          <button class="cell {{.}}" type="submit"></button>
+        </form>
+      {{end}}
+    {{end}}
+  </div>
+
+  <div id="message">{{.Message}}</div>
+
+  <form method="POST" action="/reset">
+    <button type="submit">Recommencer</button>
+  </form>
+</body>
+</html>

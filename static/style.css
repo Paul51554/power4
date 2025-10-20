@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+#game-board {
+  display: grid;
+  grid-template-columns: repeat(7, 60px);
+  grid-template-rows: repeat(6, 60px);
+  gap: 5px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.cell {
+  width: 60px;
+  height: 60px;
+  background-color: #dbe2ef;
+  border-radius: 50%;
+  border: 2px solid #3f72af;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.cell.red {
+  background-color: #f44336;
+}
+
+.cell.yellow {
+  background-color: #ffeb3b;
+}
+
+#message {
+  font-size: 1.2em;
+  margin-top: 20px;
+  color: #3f72af;
+}
+
+form {
+  margin-top: 20px;
+}
